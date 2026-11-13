@@ -1,0 +1,17 @@
+# B6ap A live findings — schedule effect predicted, dominance criterion fails
+
+2026-10-31. Complete, internally reviewed under Grace waiver. [Canonical readout](../../docs/HSI_v2_B6ap_Partition_Crossover_Readout_20261031.md).
+
+- Four authorized controls d01,d02,d05,d09: all B6ao controls with H1 characters/bits/ones identical to reference under both O/S. Exact source payloads and natural input descriptors replayed. No domain adaptation, new source selector, fitting or full B24.
+- Eight two-input/two-schedule factorials: ten known factual H2 cells reproduced, twelve crossed cells new, four exact schedule aliases. Complete Graph/Rope report equality. Eight rational forecasts persisted before all crossed targets.
+- **Primary K event approximation passes:** frozen reference average boundary cost predicts +5460.90 bits; actual fixed-input plan effects +5475,+6621,+5732,+5481. Relative errors 0.26%,17.52%,4.73%,0.37%, all <=20%. OT (raw overlap minus trim only) predicts +26.34 and fails; zero comparator fails.
+- **Separate dispatch-dominance criterion fails:** d09_O has conditional input effect -1079, magnitude 23.19% of factual +4653; limit 20%. Other path is -828 +5481, versus +5732 -1079. d05_O paths: +5475 +73 and -1073 +6621. Interaction matters; no path-independent causal percentages.
+- Event/non-event plan amplitude separation passes: minimum 5475 > maximum 2505 bits. Equal boundary count still permits substantial effects. d02 identity plans give zero plan effect but factual changes -798/-768. Descriptive dependent cases, no significance or universal law.
+- Exact T=B+O-S-R: B whole-input reduction; O duplicate input counts; S excess fragment reduction savings; R removed counts. Event plan changes: (delta O, minus delta S, minus delta R) = (-10320,+5844,+9951), (-10086,+6726,+9981), (-10872,+6076,+10528), (-10233,+5458,+10256). Raw overlap/trim mostly cancel; fragmented reduction supplies the large positive balance. S is not exclusively a boundary-defect statistic.
+- K plan-effect MAE: events 366.35, non-events 840.00, all 721.59; OT 5800.91/840.00/2080.23; Z 5827.25/840.00/2086.81. Different target from B6ao E's factual response. K does not improve zero on non-events; reference H2 cost and observed H1 schedules are required, no autonomous state.
+- Conditional two-fragment lemma: if reductions commute at joins and right reduced chunk is longer than overlap o, trimming o after a duplicated overlap contracts to length ell removes o-ell additional output characters. Two literal examples verified: overlap (000) loses four extra bits, overlap 00000 loses none, same o=5. Historical joins not individually certified for this lemma; no claim that it exhausts S.
+- 23 tests including 750 inherited literal/Graph/Rope pass comparisons and twelve new literal crossed cells. Readout verifies 23580 integer equalities and eight factorials, no new H/fits. 400.235 s, sampled RSS 2195169280 bytes, main output 36542881 bytes, one worker; shared instrumentation, internal review only.
+
+Main manifest SHA-256 `5A8DB85F88D4FA6DE5E8932151D9D9A2D50FD16BA6956E9FC137A37BDCD92489`; readout manifest `504BA2BB8037CD85CD104C4F0778DEBB9A1150339BEAF482CA8BB472EC09B65B`. Results under `results/hsi_v2/partition_crossover/`.
+
+Recommended next question: bounded trim-rule contrast on fixed inputs/schedules, distinguishing duplicated-material removal from contraction-related extra trim; preserve historical H. No next execution, model expansion or universal/fractal inference. B6ac open. Next: Iban.

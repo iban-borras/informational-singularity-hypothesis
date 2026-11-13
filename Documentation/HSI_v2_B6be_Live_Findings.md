@@ -1,0 +1,17 @@
+# B6be A — complete maximal paths; feasible short/long control prepared
+
+2026-11-01. Same fixed B6bc1MiB crop. All6956 finite identities partition into4301 maximal unique-maximum paths and2655 edges, including2659 isolated groups. Every2655 nonleaf finite group has exactly one maximal child; no ties at any crop rank. All paths start at rank1. Scope is the cropped word, not fullF3 or all iterations.
+
+4234 paths terminate at a strictly higher sibling, covering6738 groups.67 paths end at unknown exterior context, covering218 groups:40 without a local parent/147 groups and27 under an unmatched opening/71 groups. No tied-maximum or matched-blocked stops. Maximum observed length9edges ends at a crop boundary; maximum certified internal length7edges. Complete length counts for0..9edges:2659,1014,389,148,56,22,8,4,0,1.
+
+All chains start at rank1, so L_r equals the number of chains with at least r-1edges. This exactly reinterprets the previous profile as chain-length survival. It is not independent corroboration of that profile's shape: after no ties is certified, length counts follow from successive L differences. Source identities and barrier locations add information. The993 old anchors lie in628 distinct paths; their suffixes contain1599 node appearances but1013 distinct identities, not993 independent chains.
+
+One feasible pair selected in rank2 after9 target pairs/38 same-value donor triples; later strata not searched. Identical193-character targets, common179-character donor of rank1/value0, parent rank3 and affected-ancestor union A=8 in both arms. Remaining unique-maximum lengths2vs5, both subordinate stops. Donor parent rank5 and exclusion from target parents certify neutral promotion, including shared ancestry. Source intervals short[696661,696854),long[629505,629698),donor[638733,638912);372characters moved per proposed swap. Other context distributions are not matched.
+
+**Historical intervention count0; prepared predictions only.** Predicted changed identities M=2vs5, but D=2 and TV=1/6956≈0.014376% in both arms. Equal distance does not mean equal profile: ΔL short is+1at2,-1at4;long+1at2,-1at7. Consecutive-rank changes telescope generically. Full L/W/Z deltas and changed original IDs are stored. No treated historical word constructed, no treatment P/H. Source factual literal P was used for independent reconstruction. This is not an unseen/reduced predictor or HSI-specific law.
+
+80tests passed (initial78, then two added shared-ancestry donor cases; both XMLs retained);110 independent saved-record/literal/top-down checks. Producer1.328s/43749376-byte sampled peak/3025181output bytes;checker0.375s/43843584bytes. One worker, no retry or ceiling hit. All1188 previous package entries intact. Internal review under Grace waiver, no external PASS. Saved-record figure and notes include posthoc accounting, no source reparse.
+
+Canonical: `../../docs/HSI_v2_B6be_Maximum_Chains_Readout_20261101.md`. Data under `results/hsi_v2/maximum_chains/fixed_crop_20261101/`:census,control_preparation,summary,manifest. Then `readout_20261101/`:analysis,verification,readout_notes,figure,package_index. Frozen code unchanged;mutable routing/log/mailbox excluded from package.
+
+Recommend next only the two prepared swaps, verifying exact changed IDs/reach/barriers and full profiles. Not executed. Broader chain survival across scales remains a future question, with inherited copies and controls required. No newH/B, manuscript edit, B6ac closure, universal/fractal/Fibonacci-necessity claim or automatic next stage. Next: Iban.

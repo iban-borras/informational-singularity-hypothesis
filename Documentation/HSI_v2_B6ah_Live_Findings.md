@@ -1,0 +1,13 @@
+# B6ah A — Cohort and partition contrast complete
+
+2026-10-28. [Canonical readout](../../docs/HSI_v2_B6ah_Cohort_Cut_Contrast_Readout_20261028.md), [protocol](../../docs/prereg/HSI_v2_B6ah_Cohort_Cut_Contrast_v0.1.md), [run](../results/hsi_v2/cohort_cut_contrast/B22_B24_two_cohorts_M512_20261028/), [exact paired effects](../results/hsi_v2/cohort_cut_contrast/readout_20261028/numeric_reconciliation.json), [post-hoc pass accounting](../results/hsi_v2/cohort_cut_contrast/readout_20261028/pass_decomposition.json).
+
+9/9 new cases complete and separately replayed; the original H baseline is reused from verified B6ag. Two new disjoint 16-window B22 cohorts and two controls each are tested under original H and M+512. All four controls are admissible and move different words/masks in 12/10/14/12 windows. Thirty-two new 2^20-character windows cover 0.0371331% of B22. Both cohorts share one ancestor and are not independent histories.
+
+For G = transformed-frame mass / own predecessor bits, B24 paired ΔG×10^6 under H original / M+512 is: A rotate −132.082 / +245.048; A reverse −13.409 / +130.349; B rotate −275.221 / +108.458; B reverse +191.552 / −50.410. All four reverse sign when the partition changes. Three H-original effects are negative and one positive, so the previous B6ag result that all four earlier controls were lower is not general across these new controls. This is a finite descriptive result, not a calibrated statistical test or fractal claim.
+
+With unchanged B22, shifting M alone changes B24 total by −58,491,527 bits. Operator changes alter entire subsequent trajectories; this contrast does not identify an individual causal cut or disentangle bit content from structural-mask changes. G is accumulated frame mass, not independent information.
+
+Post-hoc accounting of all 16 policy/horizon comparisons separates common pass indices from unmatched accumulated stopping tails. Example B24 A rotate shifted: common −153.252 and tail +398.300 yield +245.048 (scaled by 10^6); A reverse original: common +103.763 and tail −117.172 yield −13.409. The tails can reverse the total sign, but they do not explain every sign change. This exact arithmetic is an interpretation aid, not a causal cut certificate.
+
+35 pre-run tests and one post-run reconciliation/corruption test; runtime 839.766 s, sampled peak RSS 2,564,661,248 bytes, one worker. No raw gzip, SQL, B25, adaptive replacement or external Grace audit. The previous B6ag execution remains intact; B6ac remains open. Recommend a pre-fixed equal-pass observable alongside accumulation-to-stop, with other historical contexts and partition controls; no new stage launched. Next: Iban.

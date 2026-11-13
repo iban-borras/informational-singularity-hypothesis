@@ -389,3 +389,154 @@ If α > 1, torsion grows faster than data size, indicating that positional asymm
 | 1.2 | 2026-01-28 | Added Scaling Analysis Files section (level1_geometric.py --scaling-analysis) |
 | 1.1 | 2026-01-27 | Added clarification sections for mean_children vs mean_ratio, emergence_index sources, complete variant codes with J/K |
 | 1.0 | 2026-01-25 | Initial version with data flow diagram and file reference |
+
+- 2026-11-05: [B6dg — pic amb parelles donant–donant comunes](HSI_v2_B6dg_Live_Findings.md); 49.152 intents, suports i canvi d’observable explícits.
+
+- 2026-11-05: [B6dh — marginals exactes i condicionament conjunt](HSI_v2_B6dh_Live_Findings.md);120lleis i descomposició mostral explícita.
+
+- 2026-11-05: [B6di — balanç de parelles i covariància](HSI_v2_B6di_Live_Findings.md); 120certificats i score principal conservat.
+
+- 2026-11-06: [B6dz — cohort prefixada, talls i contextos de sortida](HSI_v2_B6dz_Live_Findings.md). Artefactes en `results/hsi_v2/joint_cohort/`:193 selectors,62 llocs, certificats individuals i agregació completa; les unions dels contexts reals es distingeixen de les imatges del context original.
+
+
+B6eg (2026-11-10): [control genealògic i portes de viabilitat](HSI_v2_B6eg_Live_Findings.md). Frontera explícita, còpies conjuntes i suport de l’indicador fix; mobilitat i sensibilitat són requisits diferents. Metacontrol sintètic verificat, cap cohort històrica certificada.
+
+
+B6eh (2026-11-10): [compatibilitat de màscara dels bancs guardats](HSI_v2_B6eh_Live_Findings.md). 16/16 i 17/17 textos/màscares; unió 17/17. Cap redistribució de contingut possible amb aquests mòduls complets i màscares fixes, abans de la genealogia. Límit del conjunt, no absència d’organització HSI.
+
+
+B6ei (2026-11-10): [suport de màscares en finestres més àmplies](HSI_v2_B6ei_Live_Findings.md).48finestres,3147ocurrències,31textos/31màscares, cap alternativa en rangs2..5 observats. Reconstrucció separada completa; negatiu limitat a la selecció.
+
+
+B6ej (2026-11-10): [suport històric amb màscara i composició iguals](HSI_v2_B6ej_Live_Findings.md).35suports certificats,27parells físics/8parells de textos; amb igual nombre d’uns,15/2. Rang1, evidència exposada reconciliada; cap mobilitat genealògica ni novetat dinàmica certificada. Continuació validada, aturada anterior conservada.
+
+
+B6ek (2026-11-10): [mobilitat amb còpies conjuntes en projecció declarada](HSI_v2_B6ek_Live_Findings.md).85bits:2orígens/2assignacions;127bits:falta segon contingut dins del domini. Genealogia de reconstrucció B6ag, inventaris declarats i context estructural; no genealogia causal única ni T.
+
+
+B6el (2026-11-10): [fixed flank sensitivity](HSI_v2_B6el_Live_Findings.md). Original294/337 versus coherent swap296/337; two-state conditional sensitivity, not exceptional-order or dynamic-persistence evidence. Results: results/hsi_v2/flank_assignment/.
+
+
+B6em (2026-11-10): [descendants and cuts](HSI_v2_B6em_Live_Findings.md). Local B23-state swap: saved complete-leaf certificates imply equal transformed suffix, while two direct B24 copies retain the flank contrast. Conditional deduction, no new H run or ancestral B22 trajectory. Results: results/hsi_v2/descendant_cuts/.
+
+
+B6en (2026-11-10): [coherent controls at cuts](HSI_v2_B6en_Live_Findings.md). Fixed-bank feasibility: 12 candidates among 117 eligible origins; first pair and four mandatory images certified. Partial target image, no H-survival claim. Results: results/hsi_v2/cut_control_support/.
+
+
+B6eo (2026-11-10): [fixed coherent pair trim response](HSI_v2_B6eo_Live_Findings.md). Eight input differences give ten images: eight same-AND memberships and two trimmed copies, zero retained differences. Exact H(W) equality for local fixed-complement swap; not next-frame/B24. Results: results/hsi_v2/fixed_pair_trim_response/.
+
+- [B6ep fixed candidate responses](HSI_v2_B6ep_Live_Findings.md): B6ep: twelve fixed coherent-copy controls, seven exact erasures and five certified responses (Hamming distances 4, 2, 2, 2, 2); no unresolved case. Separate interventions in H(W), not independent samples or actual next-frame/B24 evidence.
+
+- [B6eq actual historical frame](HSI_v2_B6eq_Live_Findings.md): B6eq: the same twelve coherent-copy controls in actual frame (W0)1; one certified response of four bits, eleven exact erasures, no unresolved cases. Actual dispatch11 outer/513 inner; separate internal checker. Later-pass persistence and complete B24 are not established.
+
+- [B6er second historical pass](HSI_v2_B6er_Live_Findings.md): B6er: the four fixed B6eq survivors jointly collapse in one seam-crossing 105-bit leaf; exact second-H distance zero. All twelve fixed interventions agree by H2 (eleven by prior H1 equality), while accumulated literal copies remain distinct. Separate internal checker; no universal-erasure claim.
+
+- [B6es copy / transient / aggregate recap](HSI_v2_B6es_Live_Findings.md): reviewed synthesis and analytical next-direction proposal; no new historical experiment.
+
+- [B6et joint AND feasibility](HSI_v2_B6et_Live_Findings.md): B6et: exact joint coherent-assignment activation criterion and seven illustrative support domains (17 assignments), independently checked. Cooperative activation, constraint-forced blocking and constant collective sums distinguished; no historical H realisation or new historical cohort claimed.
+
+- **B6eu (2026-11-11):** [Coherent historical joint family](HSI_v2_B6eu_Live_Findings.md). All126 assignments of10 origins certified using saved files;2 whole F1 words with equal ones,1 whole H2 word;59 fixed zeros block activation. Complete joint dependency map, no new source decode. Results: `results/hsi_v2/historical_joint_family/`.
+
+- **B6ev (2026-11-11):** [Complete AND capacity obstruction](HSI_v2_B6ev_Live_Findings.md).91 required distinct bits from a127-bit/54-one source force at least37zeros; all169 saved donor records screened,19same-mask records/5texts leave at least53prefix zeros. Target-only impossibility in declared envelopes, no new H/source run. Results: `results/hsi_v2/and_capacity_certificate/`.
+
+- **B6ew (2026-11-11):** [Fixed seam capacity search](HSI_v2_B6ew_Live_Findings.md). One new113-bit context, no intervention support in saved117-origin pool; two inherited complete AND0s additionally block same-composition expansions. No informative capacity pass or joint search; existence of another activatable context remains open. Directed B23 prefix, no fullH/B24.
+
+- **B6ex (2026-11-11):** [Broader fixed seam cohort](HSI_v2_B6ex_Live_Findings.md).15joins/4newtargets;2invariantAND0,2control-support blockers. Neworigin118pool gives real28≤44 capacity pass but singleton text/5nonprimitive fixedzeros prevent activation. No joint solver or positivewitness; analytical control-support extension proposed.
+
+
+### B6ey — maximal bit-run controls (2026-11-12)
+
+387 origins/774 linked sites;269 nonprimitive in24classes alltext-unique within(kind,length,ones), factor1. Primitive family12960 assignments; both fixed targets blocked by capacity40>20 and9>5. Graph verifies82copied tokens andwholepool. No completeH/B24 orprobabilityclaim. Canonical: docs/HSI_v2_B6ey_Bit_Run_Controls_Readout_20261112.md; results/hsi_v2/bit_run_controls/; Documentation/HSI_v2_B6ey_Live_Findings.md.
+
+
+B6ez (2026-11-12): cataloginjectivity lemma; finiteconstructioncensus NOTRUN, lateattemptblockedtimeguard. See Documentation/HSI_v2_B6ez_Live_Findings.md andresults/hsi_v2/bit_run_uniqueness/.
+
+
+### B6ez renewal — verified, 2026-11-12
+
+Superseding executionstatus only, originalstoppedattempt retained: all22depths0..21 completed, independentautomaton/literal0..8/summarycheckPASS. Catalogmisses1/2/3 at19/20/21, zero marginalcollisions atallfixedroots. No all-depth/hybrid inference. Readout: docs/HSI_v2_B6ez_Bit_Run_Uniqueness_Renewal_Readout_20261112.md. Live: Documentation/HSI_v2_B6ez_Renewal_Live_Findings.md. Results: results/hsi_v2/bit_run_uniqueness_renewal/.
+
+
+### B6fa — Terminal-zero mechanism (2026-11-12)
+
+Paired factual/always-zero recurrence, depths 0–21, verified. Omitting zeros from step 17 explains the three fixed exceptions by an exact source recurrence and genealogy. Always-zero removes catalog misses in the fixed domain; both policies retain per-root marginal uniqueness. At depth 21, physical nonprimitive counts agree but distinct texts are 57 versus 41. No all-depth or hybrid H claim. See Documentation/HSI_v2_B6fa_Live_Findings.md, canonical docs/HSI_v2_B6fa_Terminal_Zero_Origin_Readout_20261112.md and results/hsi_v2/terminal_zero_origin/.
+
+
+### B6fb — Fixed-schedule all-depth uniqueness (2026-11-12)
+
+Structural induction, internally reviewed: every maximal binary run of every globally projected frame is unique at its (length, ones) within a fixed terminal schedule. Scope excludes naked snapshots, arbitrary substrings, schedule pooling and hybrid H; it does not determine order or relations between runs. All 1,728 bounded comparisons and two negative scope controls verified. See Documentation/HSI_v2_B6fb_Live_Findings.md, canonical docs/HSI_v2_B6fb_Fixed_Schedule_Uniqueness_Proof_20261112.md and its Readout, and results/hsi_v2/nonprimitive_uniqueness/.
+
+
+### B6fc — 2026-11-12
+
+Bounded synthetic H closure pilot: 72 fixed geometries and three references fully verified. Zero within-output nonprimitive equal-margin collisions under actual H; no-trim ablation collides in 39 cases. H differs from P in all 72 sweep cases, which does not establish nonuniqueness. No historical-scale claim. See `Documentation/HSI_v2_B6fc_Live_Findings.md` and `results/hsi_v2/hybrid_closure/`.
+
+
+### B6fd — Retained fragment adjacency, 2026-11-12
+
+Exact retained-fragment reconstruction and an exhaustive finite F4 H family: 514 of 7,750 geometries contain within-output equal-margin nonprimitive word collisions; 67 positive outputs are balanced. All 7,825 new and saved cases verified. The selected 0010/0100 witness uses the no-drop branch and also occurs without trim. No historical-scale or admissible-control claim. See [live findings](HSI_v2_B6fd_Live_Findings.md) and `results/hsi_v2/fragment_adjacency/`.
+
+
+### B6fe — Balanced trim collision, 2026-11-12
+
+Fixed F4 19/12 certificate: 0010101 and 1010100 share margins 7/3. A 12-token trim removes 10 duplicate images plus external 0). Restoring the full 12-token gap preserves balance and removes all nonprimitive collision classes, with other deletions unchanged. Exact identity and restoration verification passed; restoring only external 0) is not yet tested. See [live findings](HSI_v2_B6fe_Live_Findings.md) and `results/hsi_v2/trim_collision/`. Synthetic mechanism only.
+
+
+### B6ff — External two-token restoration, 2026-11-12
+
+Restoring only external `0)` in the fixed 19/12 case removes all nonprimitive margin collisions while preserving the ten duplicate-image deletions and every other deletion. The first selected chain splits, the second persists; final/minimum parenthesis balance becomes -1. Independent identities, dual construction and whole-word scans passed. This is not a balanced repair or historical control. See [live findings](HSI_v2_B6ff_Live_Findings.md) and `results/hsi_v2/excess_trim/`.
+
+
+### B6fg — Separate token restoration, 2026-11-12
+
+Restoring the external zero alone or closing parenthesis alone removes all nonprimitive collision classes in the fixed case. Zero-only lengthens the word to 8/3 and preserves the exact parenthesis sequence, but is not a prefix drop. Close-only preserves the binary sequence and splits the word, with balance -1. Both keep 107 deletion identities. Original/joint endpoints reused; two new arms verified. See [live findings](HSI_v2_B6fg_Live_Findings.md) and `results/hsi_v2/single_token_trim/`. No historical or inventory-preserving-control claim.
+
+
+### B6fh — Input donor support, 2026-11-12
+
+Complete F4 census: 13 groups, 26 maximal runs, 11 mask/length classes. Two run classes supply 44 distinct-word disjoint pairs; complete groups have no donor diversity. A pre-execution correction removed unnecessary per-site ones matching. Five fixtures and independent source/census verification passed. Donor support exists, but copy coherence, enclosing inventories, output margins and collision variation remain untested. No H run. See [live findings](HSI_v2_B6fh_Live_Findings.md) and `results/hsi_v2/donor_support/`.
+
+
+### B6fi — Copy and inventory rigidity, 2026-11-12
+
+All2,048 full-circuit assignments of11 birth bits were enumerated; only the original preserves the F4 maximal-run inventory. Independent genealogy/search checks pass. A separate consensus proof fixes18/19 origins without AND; exact total ones fixes the sole final bit, proving the direct-copy/inventory domain is also a singleton. The raw consensus test remains labelled incomplete; conservation is a distinct analytic corollary. No H/output collision test. See [live findings](HSI_v2_B6fi_Live_Findings.md) and `results/hsi_v2/copy_inventory/`.
+
+
+### B6fj — Post-H inventory feasibility, 2026-11-12
+
+The saved F4 H19/12 state remains a singleton: only the original survives direct-copy constraints among 5,400 inventory redistributions, and only one birth assignment/source survives among 2,048 full-circuit assignments. Independent checks agree. Donor consensus anchors 25/27 retained origins; complete word membership and multiplicities explain the remaining bits. Its raw incomplete flag is retained. No subsequent H or collision-variation test. See [live findings](HSI_v2_B6fj_Live_Findings.md) and `results/hsi_v2/post_h_inventory/`. The result is finite and source-specific.
+
+
+### B6fk — Prefixed post-H feasibility ladder, 2026-11-13
+
+Six saved F4/F5/F6 × inner16/32 states, overlap4, all certify only the original C1 word through independently checked copy/inventory deductions. No exhaustive assignment search was needed or performed; four spaces exceed the old enumeration caps. All six masks are unbalanced, so this is not a balanced-tree replication. C2 output uniqueness follows by inclusion/membership, with birth counts uncomputed. See [live findings](HSI_v2_B6fk_Live_Findings.md) and `results/hsi_v2/post_h_ladder/`. No next H or collision test; no replacement or unresolved case.
+
+
+### B6fl — Balanced post-H selection, 2026-11-13
+
+The prefixed selector validates 36 balanced cases in the 72-sweep bank and selects six depth/outer strata. Every selected case certifies a singleton C1 output. Two F4 cases share the same word, so six geometry cases represent five distinct outputs; 30 balanced cases remain untested. 180 checked deductions fix 366 run slots, with no exhaustive enumeration or raised caps. C2 output singleton follows by inclusion/membership; birth counts uncomputed. See [live findings](HSI_v2_B6fl_Live_Findings.md) and `results/hsi_v2/balanced_post_h_ladder/`. No next H, collision contrast or universal-rigidity claim.
+
+
+### B6fm — constraint sufficiency (2026-11-13)
+
+Observed run vocabulary and copies leave at most one suffix bit free in the six fixed B6fl cases; total output ones closes that freedom. Exact multiplicities unnecessary in this conditional hierarchy. Read `Documentation/HSI_v2_B6fm_Live_Findings.md`; canonical parent-workspace readout `docs/HSI_v2_B6fm_Constraint_Sufficiency_Readout_20261113.md`; results `results/hsi_v2/constraint_sufficiency/`. Internal validation, no universal claim.
+
+
+### B6fn — positional reconstruction criterion (2026-11-13)
+
+Same six B6fl geometry cases: positional donor supports and certified copies have exactly the same complete word sets as whole donor vocabulary plus copies. All copy classes are anchored by a unanimous donor coordinate, except the final suffix in five cases; total ones resolves it. Read `Documentation/HSI_v2_B6fn_Live_Findings.md`; canonical parent-workspace readout `docs/HSI_v2_B6fn_Positional_Sufficiency_Readout_20261113.md`; results `results/hsi_v2/positional_sufficiency/`. Six geometries/five words, finite retrospective constraint result, not an HSI universality claim.
+
+
+### Recapitulació científica completa fins a B6fn — 2026-11-13
+
+Llegir primer `Documentation/HSI_v2_Complete_Research_Recap_Live_Findings_20261113.md`. Síntesi canònica al workspace pare: `docs/HSI_v2_Complete_Research_Recap_20261113.md`; annex `docs/HSI_v2_Complete_Research_Recap_Source_Index_20261113.md`. Cobreix antecedents HSI v2, B22/B23/B24 i les 171 etapes B6 fins a B6fn, separant demostracions condicionades, certificats finits, observacions i preguntes obertes. Fonts/identitats: `results/hsi_v2/complete_research_recap/20261113/`. Documentació retrospectiva, cap nou experiment o canvi de manuscrit.
+
+
+### B6fp pilot de contingut i context — 2026-11-13
+
+Pilot sintètic complet i revisat:14 casos, controls A/B, indicador C i resposta física Y. Preservar zeros de cada tram fixa tots els AND primitius d’una passada H; C i Y poden variar per mecanismes diferents. Recuperació: `Documentation/HSI_v2_B6fp_Content_Context_Pilot_Live_Findings_20261113.md`, informe canònic `docs/HSI_v2_B6fp_Content_Context_Pilot_Readout_20261113.md` i `results/hsi_v2/content_context_pilot/`. Cap aplicació històrica executada.
+
+
+### B6fq — incidències de còpia dels sis casos guardats (2026-11-13)
+
+Sis casos petits construïts, revisats internament: quatre sense suport per a C i dos F6 amb C variable sota A. Amb B, les restriccions de còpia i zeros per tram fixen tota l’assignació en els sis casos. Resultat finit; no és una mesura de B22/B23/B24. Llegir `Documentation/HSI_v2_B6fq_Saved_Copy_Incidence_Live_Findings_20261113.md`; informe canònic al workspace pare `docs/HSI_v2_B6fq_Saved_Copy_Incidence_Readout_20261113.md`; paquet reproduïble `results/hsi_v2/copy_incidence/delivery_manifest_20261113.json`.

@@ -1,0 +1,15 @@
+# B6ag A v0.2 — Two-transition lineage comparison completed
+
+2026-10-28. [Canonical readout](../../docs/HSI_v2_B6ag_128MiB_Interiteration_Readout_20261028.md); [protocol amendment](../../docs/prereg/HSI_v2_B6ag_Interiteration_Lineages_v0.2.md); [run](../results/hsi_v2/interiteration_lineages/B22_B24_128MiB_20261028/); [numeric reconciliation](../results/hsi_v2/interiteration_lineages/readout_128mib_20261028/numeric_reconciliation.json).
+
+The original and all four fixed ancestral reorganizations are admissible and completed both B22→B23 and B23→B24; 5/5 cases have complete separate Rope observable replays. Recovered B22 exactly equals the retained B23 prefix; full baseline B23/B24 words equal retained sources. Historical pass curves agree. Counterfactual curves are checked by a separate implementation, not independently bound to complete external historical words. The previous stopped 16 MiB run remains intact and unresolved.
+
+All five B22 inputs have the same structural length, bit count, ones, parenthesis counts, net delta and terminal state; all five yield distinct B23 bit counts. This is a finite counterexample to prediction of this transition from those global totals and state alone. The interventions change both local bit arrangements and structural masks, so do not assign the effect to one of them. H cuts and stopping rules may influence it.
+
+For `G = transformed-frame bits / own predecessor bits`, paired ΔG×10^6 relative to original is: rotate +6.308 / −231.709; reverse −10.277 / −178.940; hash0 +0.888 / −283.561; hash1 −5.055 / −349.788 for B23 / B24 respectively. This is an absolute ratio difference scaled by one million, not relative percent. B24 bit-count differences are −55,487,972 / −46,573,980 / −69,583,957 / −87,346,943. All four controls fall below baseline at B24, while B23 effects have both signs. These are four dependent, fixed descriptive controls, not a calibrated p-value, universal pattern or proof of fractality.
+
+Sixteen fixed windows cover 16,777,216 structural characters (0.0185665% of B22). The designated direct-image ledger has 16/32/64 intervals at B22/B23/B24 per case; it is not an exhaustive AND-descendant census. The exact mass accounting separates two direct copies, three literals and transformed-frame mass; transformed mass can itself contain copies and is not independent information.
+
+29 pre-execution tests, including 504 literal configurations and a complete synthetic five-case run. Runtime 420.843 s; sampled peak RSS 2,572,468,224 bytes; one worker. B24 baseline codec 29,057,862 bytes, above the original 16 MiB cap and below the authorized 128 MiB. No SQL, raw-gzip or B25. Internal validation under Iban's external-review waiver; no Grace PASS. B6ac remains open.
+
+Next recommendation: test additional ancestral cohorts and structural controls with a fixed design, while separating possible cut effects from organization. Two transitions do not determine a fractal dimension or a large-scale emergence threshold. No next experiment has been launched. Next: Iban.

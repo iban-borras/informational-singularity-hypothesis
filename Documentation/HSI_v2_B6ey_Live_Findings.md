@@ -1,0 +1,3 @@
+# B6ey live findings
+
+387 origins/774 linked sites;118 primitive and269 nonprimitive. Separate exact(kind,length,ones,text)inventories.24 nonprimitive classes each contain one distinct text: factor1, no new nonprimitive mobility. Total12960 assignments derive entirely from primitive classes. Both fixed targets fully covered; capacity40>20 and9>5 prevents activation. No joint search, positive historical witness, completeH pass orB24. Graph check passed82tokens andwholepool. Finite exposedbank, not universal uniqueness or probability law. See canonical docs/HSI_v2_B6ey_Bit_Run_Controls_Readout_20261112.md.

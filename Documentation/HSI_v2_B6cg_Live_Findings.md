@@ -1,0 +1,15 @@
+# B6cg A — second fixed bank on shared six-source support
+
+2026-11-03. Completed and verified; internal review only.
+
+[Scientific readout](../../docs/HSI_v2_B6cg_Second_Assignment_Bank_Readout_20261103.md), [contract](../../docs/prereg/HSI_v2_B6cg_Second_Assignment_Bank_v0.1.md), [figure](../results/hsi_v2/second_assignment_bank/readout_20261103/figure/second_assignment_bank.png), [exact comparison](../results/hsi_v2/second_assignment_bank/B22_B23_B24_second_bank_20261103/analyze/comparison.json), [coverage](../results/hsi_v2/second_assignment_bank/B22_B23_B24_second_bank_20261103/prepare/coverage.json), [verification](../results/hsi_v2/second_assignment_bank/B22_B23_B24_second_bank_20261103/verify/verification.json), [package](../results/hsi_v2/second_assignment_bank/readout_20261103/package_index.json).
+
+B6cg-v1 fixed before candidate reads; same 32×32 attempts per source, definitions and three weighting rules. 1,741 old signatures, 1,859 new, 920 shared; 821 old lost and 939 new-only explicit. Retained block counts 329/43/91/206/0/251. Q3/outside has no shared support, so remains untested. All 12 blocks retained. Pooled physical weights remain pooled over three depths separately inside each bank, not shared across banks; equal inventory weight is the primary direct comparison.
+
+On matched support, three of five comparable blocks preserve their trajectory shape under all three weights: Q2/copy1 peak, Q2/copy2 valley, Q4/outside peak. Yet all three reverse their net B22→B24 direction from positive to negative under all three weights. Equal-weight deltas old/new: +14.456/−0.984 pp, +18.209/−7.009 pp, +21.008/−3.598 pp. Shape agreement does not mean equal distributions, net direction or periodicity.
+
+Q1/copy1 changes peak→nondecreasing under all weights. Q3/copy2 changes peak→valley (equal/own) or nondecreasing (pooled). Q4/outside equal-weight old full trajectory already changes from nondecreasing to peak when restricted: coverage and representative changes must remain separate. Q2's two provenances have different inventories; their opposite shapes cannot yet be attributed to provenance itself.
+
+2,338 old certified groups reused; 2,291 new groups certified in 18 lots, no reusable physical matches. This does not establish genealogical independence. 58,131 old + 54,658 new pairs verified, 11,040 bins and 180 additional identities. Selector/index and some matching/summary helpers shared and disclosed. 656 tests/50 modules, 20 new; one initial test-fixture alias corrected before freeze. 200 code identities, 196 predecessors unchanged. 24 phases, 826.312 s wall, 792.375 s phase sum, 2,184.19 MiB sampled peak, one worker; no execution failure or ceiling change.
+
+Proposed only: feasibility of matching inventories also between Q2/copy1 and Q2/copy2 using saved banks, to distinguish provenance from differing inventory composition. No third selector, new contrast, H/global P, manuscript change or universal/fractal claim. B6ac remains open. STOP. Next: Iban.
