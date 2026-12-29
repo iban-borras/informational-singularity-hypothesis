@@ -2,6 +2,8 @@
 
 # ISH Agents System (Informational Singularity Hypothesis)
 
+> **Paper, version 1 ([10.5281/zenodo.18721272](https://doi.org/10.5281/zenodo.18721272)).** Notice (December 2026). After publication we found a defect in the generator program: it added one extra zero at each of the first 16 iterations of variant B. Later iterations copied those extra zeros. The figures reported for variant B in this version were measured on that data. The data have been regenerated with the corrected program and the results are being re-derived. A revised version will replace this one and will state what changes. The variant B figures in this README and the generator on the main branch predate that correction.
+
 This project implements a modular agent system to explore the **Informational Singularity Hypothesis (ISH)** developed by Iban Borràs. The system generates primitive binary sequences Φ and uses specialized agents to detect emergent patterns Pₖ and infer rules ωₖ from the Primordial Holographic Field.
 
 ## Project Description
